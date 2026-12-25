@@ -1,0 +1,2 @@
+config SHIELD_HHKB_SPANISH
+    def_bool $(shields_list_contains,hhkb_spanish)
